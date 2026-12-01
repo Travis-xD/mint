@@ -1,1 +1,1 @@
-/tmp/mint-export-yekNlP/docs/ARCHITECTURE.md
+/tmp/mint-export-dx3NJl/docs/ARCHITECTURE.md

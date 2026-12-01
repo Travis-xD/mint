@@ -1,1 +1,1 @@
-/tmp/mint-export-yekNlP/docs/architecture/frontend.md
+/tmp/mint-export-dx3NJl/docs/architecture/frontend.md

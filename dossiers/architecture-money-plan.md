@@ -1,1 +1,1 @@
-/tmp/mint-export-yekNlP/docs/architecture/money-plan.md
+/tmp/mint-export-dx3NJl/docs/architecture/money-plan.md

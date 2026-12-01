@@ -1,1 +1,1 @@
-/tmp/mint-export-yekNlP/docs/architecture/ingest.md
+/tmp/mint-export-dx3NJl/docs/architecture/ingest.md
