@@ -213,7 +213,10 @@ function stageTree({ source, ref, deny, exclude, log }) {
     execFileSync('tar', ['-x', '-C', stage], { input: tar });
 
     // Read the slugs first: a pin link is a symlink, and its target may be on the list too.
-    const omitted = [...walkFiles(stage)].filter((rel) => isExcluded(rel, exclude));
+    const omitted = [];
+    for (const rel of [...walkFiles(stage)]) {
+      if (isExcluded(rel, exclude)) omitted.push(rel);
+    }
     const slugs = omitted.filter((rel) => /^dossiers\/[^/]+\.md$/.test(rel)).map((rel) => /^slug:\s*(\S+)/m.exec(readFileSync(join(stage, rel), 'utf8'))?.[1]).filter(Boolean);
     for (const rel of omitted) rmSync(join(stage, rel), { force: true });
     pruneEmptyDirs(stage);
