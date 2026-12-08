@@ -15,7 +15,7 @@
 | [../CONTRIBUTING.md](../CONTRIBUTING.md) | Sending a change: tests, sign-off, ground rules |
 | [../SECURITY.md](../SECURITY.md) | Reporting a vulnerability |
 | [../android-shell/README.md](../android-shell/README.md) | Building the optional Android app |
-| `AGENTS.md` (repo root, private tree only) | Commands, conventions and traps for coding agents |
+| [../AGENTS.md](../AGENTS.md) | Commands, conventions and traps for coding agents (CLAUDE.md imports it) |
 | [PRD.md](PRD.md) | What Mint is for, who uses it, features with their state, what it will not do |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Components, data flow, storage, auth and external services, one page |
 | [architecture/ingest.md](architecture/ingest.md) | Redbark client, sync schedule, how rows are written, the webhook |
@@ -25,6 +25,7 @@
 | [architecture/access.md](architecture/access.md) | The gate, the fingerprint lock, the assistant door and the in-app chat |
 | [architecture/frontend.md](architecture/frontend.md) | The single page app, the service worker and the offline queue |
 | [architecture/running.md](architecture/running.md) | Demo, local, container and real modes, backups, the Android shell, the pipeline |
+| [access.md](access.md) | Ops note: the Cloudflare Access app and front that gate the live install, and rotating its AUD |
 | [DECISIONS.md](DECISIONS.md) | Dated record of why it is built this way |
 | [../DESIGN.md](../DESIGN.md) | How it looks: device, direction, identity, tokens, what it refuses |
 

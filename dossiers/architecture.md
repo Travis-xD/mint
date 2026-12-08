@@ -1,1 +1,1 @@
-/tmp/mint-export-dx3NJl/docs/ARCHITECTURE.md
+../docs/ARCHITECTURE.md

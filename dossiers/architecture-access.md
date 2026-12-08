@@ -1,1 +1,1 @@
-/tmp/mint-export-dx3NJl/docs/architecture/access.md
+../docs/architecture/access.md

@@ -1,1 +1,1 @@
-/tmp/mint-export-dx3NJl/docs/architecture/frontend.md
+../docs/architecture/frontend.md
