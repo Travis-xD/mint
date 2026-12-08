@@ -1,1 +1,1 @@
-/tmp/mint-export-dx3NJl/docs/PRD.md
+../docs/PRD.md

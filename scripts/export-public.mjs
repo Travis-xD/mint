@@ -45,7 +45,7 @@
 import { execFileSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
-import { dirname, join, relative, resolve, sep } from 'node:path';
+import { dirname, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FORBIDDEN_PATHS, denylistEntries, denylistFile, loadDenylist, scanHistory, scanStagedDiff, scanText, scanTree, summarise } from './secret-scan.mjs';
 
@@ -72,6 +72,8 @@ export const EXCLUDE = [
   /^android-shell\/dist\//,
   /^\.claude\//,
   /^(CLAUDE|AGENTS)\.md$/,
+  // AGENTS.md's pin link for dossier-scribe; scrubPrivateRefs drops its lock entry and the index link.
+  /^dossiers\/agents\.md$/,
   // The private merge gate's wiring: it names the tooling around Mint, which the public tree has no use for.
   /^\.\w+-gate\.json$/,
   /^e2e\//,
@@ -95,6 +97,24 @@ function pruneEmptyDirs(dir) {
   for (const name of readdirSync(dir)) {
     const p = join(dir, name);
     if (statSync(p).isDirectory()) { pruneEmptyDirs(p); if (!readdirSync(p).length) rmSync(p, { recursive: true }); }
+  }
+}
+
+// A left-out file must leave no pointer behind in the public copy: a markdown link to it becomes
+// plain text, and a left-out pinned dossier loses its entry in the dossier lock.
+function scrubPrivateRefs(stage, omitted, slugs) {
+  const lock = join(stage, 'dossiers', '.dossier-lock.json');
+  if (slugs.length && existsSync(lock)) {
+    const body = JSON.parse(readFileSync(lock, 'utf8'));
+    for (const slug of slugs) delete body.docs?.[slug];
+    writeFileSync(lock, JSON.stringify(body, null, 2) + '\n');
+  }
+  for (const rel of walkFiles(stage)) {
+    if (!rel.endsWith('.md')) continue;
+    const text = readFileSync(join(stage, rel), 'utf8');
+    const out = text.replace(/\[([^\]]+)\]\(([^)\s#]+)(#[^)\s]*)?\)/g, (link, label, target) =>
+      (/^[a-z][a-z0-9+.-]*:/i.test(target) || !omitted.has(posix.normalize(posix.join(posix.dirname(rel), target))) ? link : `\`${label}\``));
+    if (out !== text) writeFileSync(join(stage, rel), out);
   }
 }
 
@@ -192,11 +212,15 @@ function stageTree({ source, ref, deny, exclude, log }) {
     const tar = execFileSync('git', ['-C', source, 'archive', '--format=tar', ref], { maxBuffer: 1 << 30 });
     execFileSync('tar', ['-x', '-C', stage], { input: tar });
 
+    // Read the slugs first: a pin link is a symlink, and its target may be on the list too.
     const omitted = [];
     for (const rel of [...walkFiles(stage)]) {
-      if (isExcluded(rel, exclude)) { rmSync(join(stage, rel), { force: true }); omitted.push(rel); }
+      if (isExcluded(rel, exclude)) omitted.push(rel);
     }
+    const slugs = omitted.filter((rel) => /^dossiers\/[^/]+\.md$/.test(rel)).map((rel) => /^slug:\s*(\S+)/m.exec(readFileSync(join(stage, rel), 'utf8'))?.[1]).filter(Boolean);
+    for (const rel of omitted) rmSync(join(stage, rel), { force: true });
     pruneEmptyDirs(stage);
+    scrubPrivateRefs(stage, new Set(omitted), slugs);
     log(`omitted ${omitted.length} file(s) on the exclude list`);
 
     const denyList = loadDenylist(deny);

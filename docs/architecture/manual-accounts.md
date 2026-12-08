@@ -3,7 +3,7 @@ slug: mint-architecture-manual-accounts
 name: Mint architecture, manual accounts
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Manual accounts, CSV import, Wise and exchange rates

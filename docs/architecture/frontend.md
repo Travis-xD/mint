@@ -3,7 +3,7 @@ slug: mint-architecture-frontend
 name: Mint architecture, frontend
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Frontend: the single page app and its offline layer

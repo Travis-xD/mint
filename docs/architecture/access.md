@@ -3,7 +3,7 @@ slug: mint-architecture-access
 name: Mint architecture, access
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Access: the gate, the lock, the assistant door and the chat

@@ -1,1 +1,1 @@
-/tmp/mint-export-dx3NJl/docs/architecture/manual-accounts.md
+../docs/architecture/manual-accounts.md

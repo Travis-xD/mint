@@ -1,1 +1,1 @@
-/tmp/mint-export-dx3NJl/docs/architecture/running.md
+../docs/architecture/running.md

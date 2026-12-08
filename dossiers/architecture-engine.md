@@ -1,1 +1,1 @@
-/tmp/mint-export-dx3NJl/docs/architecture/engine.md
+../docs/architecture/engine.md
