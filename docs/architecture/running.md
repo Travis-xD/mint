@@ -14,7 +14,7 @@ The same server runs in four ways. What differs is who sits in front of it and w
 
 - Real: `node server.mjs` behind a login gateway, reading `.env` from `MINT_HOME`. `MINT_GATE_KEY`, `MINT_USER` and `MINT_ORIGIN` are the settings an install must carry. <!-- src: server.mjs:44-46, .env.example:4-16 -->
 - Demo: `node scripts/demo-seed.mjs` starts a fake Redbark, a real server in an empty temp directory and a small front, seeds invented budgets, goals, assets, shares, subscriptions and debts, and deletes the directory on exit. No key, no bank, nothing kept. <!-- src: scripts/demo-seed.mjs:1-10 -->
-- Local: `node scripts/local.mjs` runs the real server on a random inner port with a fresh gate key each run, the fingerprint lock off and the origin set to `127.0.0.1:<port>`, behind the loopback-only front, on port 8981 by default. Nothing is invented and nothing is deleted on exit; the book is `MINT_HOME/data/mint.db`. <!-- src: scripts/local.mjs:1-9, scripts/local.mjs:17-34 -->
+- Local: `node scripts/local.mjs` runs the real server on a random inner port (or `MINT_INNER_PORT`, so an assistant on the same box can call it directly with `MINT_API_KEY`) with a fresh gate key each run, the fingerprint lock off and the origin set to `127.0.0.1:<port>`, behind the loopback-only front, on port 8981 by default. Nothing is invented and nothing is deleted on exit; the book is `MINT_HOME/data/mint.db`. <!-- src: scripts/local.mjs:1-9, scripts/local.mjs:17-37 -->
 - Fixture: `scripts/ui-fixture.mjs` is the demo's engine with the lock and scheduler off and no `.env` read, for screenshots, UI passes and the merge gate's journeys. <!-- src: scripts/ui-fixture.mjs:1-12 -->
 - Container: the image is `node:22-alpine` plus the source, with no install or build step, `MINT_HOME=/data`, a non-root `node` user and a `/healthz` health check. Compose offers the demo by default, `--profile local` and `--profile real`, all published on the host's loopback only. <!-- src: Dockerfile:1-33, docker-compose.yml:1-12 -->
 
@@ -35,7 +35,7 @@ The same server runs in four ways. What differs is who sits in front of it and w
 
 - CI runs the syntax check, `node --test test/` and the secret scan on every push, pull request and weekly. Tests need no network and use fakes for Redbark, Wise and Frankfurter. <!-- src: .github/workflows/ci.yml:1-32, test/fixtures/fake-redbark.mjs:1-3, README.md:56 -->
 - A release is a `CHANGELOG.md` section: a workflow compares its version with the tags, runs the tests, builds and checks the image through the demo, pushes it for amd64 and arm64 and tags the release. <!-- src: docs/maintainers.md:25 -->
-- Publishing to the public repository is `scripts/export-public.mjs`, which commits the tracked files minus an exclude list, after a secret and personal-data scan and an image gate, as one new commit. <!-- src: docs/maintainers.md:31-52, scripts/export-public.mjs:69-78 -->
+- Publishing to the public repository is `scripts/export-public.mjs`, which commits the tracked files minus an exclude list, after a secret and personal-data scan and an image gate, as one new commit. <!-- src: docs/maintainers.md:31-52, scripts/export-public.mjs:66-80 -->
 - The weekly upkeep workflow checks links in the docs and runs `dossier-scribe` over `dossiers/` to flag claims whose cited files changed. <!-- src: .github/workflows/upkeep.yml:24-31, .github/workflows/upkeep.yml:62-71 -->
 
 ## Unverified
