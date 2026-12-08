@@ -9,7 +9,7 @@
           "specs": [
             "Dockerfile:1-3"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "Dockerfile": {
               "path": "Dockerfile",
@@ -29,7 +29,7 @@
           "specs": [
             "server.mjs:2"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -49,7 +49,7 @@
           "specs": [
             "lib/db.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/db.mjs": {
               "path": "lib/db.mjs",
@@ -69,7 +69,7 @@
           "specs": [
             "lib/redbark.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/redbark.mjs": {
               "path": "lib/redbark.mjs",
@@ -89,7 +89,7 @@
           "specs": [
             "lib/schedule.mjs:7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/schedule.mjs": {
               "path": "lib/schedule.mjs",
@@ -109,7 +109,7 @@
           "specs": [
             "scripts/demo-seed.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/demo-seed.mjs": {
               "path": "scripts/demo-seed.mjs",
@@ -134,7 +134,7 @@
             "test/fixtures/csv/ing.csv",
             "test/fixtures/csv/macquarie.csv"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "test/fixtures/csv/commbank-split.csv": {
               "path": "test/fixtures/csv/commbank-split.csv",
@@ -174,7 +174,7 @@
           "specs": [
             "LICENSE:1-2"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "LICENSE": {
               "path": "LICENSE",
@@ -194,7 +194,7 @@
           "specs": [
             ".env.example:20-21"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".env.example": {
               "path": ".env.example",
@@ -215,7 +215,7 @@
             "docker-compose.yml:22",
             "docker-compose.yml:52"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "docker-compose.yml": {
               "path": "docker-compose.yml",
@@ -246,7 +246,7 @@
             ".github/workflows/ci.yml:30",
             ".github/workflows/ci.yml:32"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".github/workflows/ci.yml": {
               "path": ".github/workflows/ci.yml",
@@ -276,7 +276,7 @@
           "specs": [
             "SECURITY.md:3-7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "SECURITY.md": {
               "path": "SECURITY.md",
@@ -291,8 +291,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.207Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.938Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-prd": {
       "claims": {
@@ -304,7 +304,7 @@
             "lib/budgets.mjs:1-8",
             "lib/budgets.mjs:273"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/cycles.mjs": {
               "path": "lib/cycles.mjs",
@@ -344,7 +344,7 @@
           "specs": [
             "lib/safe.mjs:1-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/safe.mjs": {
               "path": "lib/safe.mjs",
@@ -365,7 +365,7 @@
             "lib/plan.mjs:1-7",
             "lib/goals.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/plan.mjs": {
               "path": "lib/plan.mjs",
@@ -396,7 +396,7 @@
             "lib/debt.mjs:1-6",
             "lib/homeloan.mjs:1-7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/debt.mjs": {
               "path": "lib/debt.mjs",
@@ -427,7 +427,7 @@
             "lib/forecast.mjs:1-4",
             "lib/api.mjs:652"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/forecast.mjs": {
               "path": "lib/forecast.mjs",
@@ -459,7 +459,7 @@
             "lib/schedule.mjs:6-14",
             "lib/webhook.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/redbark.mjs": {
               "path": "lib/redbark.mjs",
@@ -502,7 +502,7 @@
             "server.mjs:55-57",
             "lib/income.mjs:324-361"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/manual.mjs": {
               "path": "lib/manual.mjs",
@@ -553,7 +553,7 @@
             "test/fixtures/csv/nab.csv",
             "docs/faq.md:46"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "test/fixtures/csv/nab.csv": {
               "path": "test/fixtures/csv/nab.csv",
@@ -579,7 +579,7 @@
             "lib/wise.mjs:1-9",
             "lib/wisesync.mjs:1-9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/wise.mjs": {
               "path": "lib/wise.mjs",
@@ -612,7 +612,7 @@
             "lib/quotes.mjs:1-14",
             "lib/superfund.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/networth.mjs": {
               "path": "lib/networth.mjs",
@@ -663,7 +663,7 @@
             "lib/categorise.mjs:1-4",
             "lib/categorise.mjs:222-250"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/categorise.mjs": {
               "path": "lib/categorise.mjs",
@@ -694,7 +694,7 @@
             "lib/transfers.mjs:1-5",
             "lib/spend.mjs:1-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/transfers.mjs": {
               "path": "lib/transfers.mjs",
@@ -728,7 +728,7 @@
             "lib/alerts.mjs:1-10",
             "lib/insights.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/recurring.mjs": {
               "path": "lib/recurring.mjs",
@@ -790,7 +790,7 @@
             "lib/views.mjs:1-5",
             "lib/logos.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/search.mjs": {
               "path": "lib/search.mjs",
@@ -834,7 +834,7 @@
             "lib/taxestimate.mjs:1-10",
             "lib/taxrates.mjs:1-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/tax.mjs": {
               "path": "lib/tax.mjs",
@@ -894,7 +894,7 @@
           "specs": [
             "lib/owed.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/owed.mjs": {
               "path": "lib/owed.mjs",
@@ -914,7 +914,7 @@
           "specs": [
             "lib/reports.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/reports.mjs": {
               "path": "lib/reports.mjs",
@@ -935,7 +935,7 @@
             "public/sw.js:1-5",
             "public/core.js:368-376"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/sw.js": {
               "path": "public/sw.js",
@@ -966,7 +966,7 @@
             "lib/lock.mjs:1-3",
             "server.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/lock.mjs": {
               "path": "lib/lock.mjs",
@@ -999,7 +999,7 @@
             "lib/chatproxy.mjs:1-5",
             "server.mjs:239-246"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/assistant.mjs": {
               "path": "lib/assistant.mjs",
@@ -1053,7 +1053,7 @@
             "scripts/backup.mjs:1-10",
             "android-shell/README.md:3"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/demo-seed.mjs": {
               "path": "scripts/demo-seed.mjs",
@@ -1113,7 +1113,7 @@
           "specs": [
             "public/demo-math.js:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/demo-math.js": {
               "path": "public/demo-math.js",
@@ -1134,7 +1134,7 @@
             "docs/faq.md:15-17",
             "lib/redbark.mjs:1-2"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "docs/faq.md": {
               "path": "docs/faq.md",
@@ -1164,7 +1164,7 @@
           "specs": [
             "docs/faq.md:51"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "docs/faq.md": {
               "path": "docs/faq.md",
@@ -1185,7 +1185,7 @@
             "lib/tax.mjs:3-5",
             "lib/taxrates.mjs:9-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/tax.mjs": {
               "path": "lib/tax.mjs",
@@ -1216,7 +1216,7 @@
             "README.md:41",
             "docs/faq.md:7-9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "README.md": {
               "path": "README.md",
@@ -1241,8 +1241,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.226Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.957Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture": {
       "claims": {
@@ -1253,7 +1253,7 @@
             "server.mjs:1-8",
             "server.mjs:147-191"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -1285,7 +1285,7 @@
             "server.mjs:495-535",
             "server.mjs:537-591"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -1327,7 +1327,7 @@
             "lib/db.mjs:383-385",
             "lib/db.mjs:616-640"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/db.mjs": {
               "path": "lib/db.mjs",
@@ -1370,7 +1370,7 @@
             "lib/webhook.mjs:1-8",
             "lib/schedule.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/redbark.mjs": {
               "path": "lib/redbark.mjs",
@@ -1420,7 +1420,7 @@
           "specs": [
             "lib/engine.mjs:1-6"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/engine.mjs": {
               "path": "lib/engine.mjs",
@@ -1451,7 +1451,7 @@
             "lib/owed.mjs:1-4",
             "lib/tax.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/cycles.mjs": {
               "path": "lib/cycles.mjs",
@@ -1584,7 +1584,7 @@
             "lib/wisesync.mjs:1-4",
             "lib/fx.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/manual.mjs": {
               "path": "lib/manual.mjs",
@@ -1635,7 +1635,7 @@
             "lib/api.mjs:1-2",
             "server.mjs:483-486"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/api.mjs": {
               "path": "lib/api.mjs",
@@ -1666,7 +1666,7 @@
             "lib/assistant.mjs:1-10",
             "lib/chatproxy.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/assistant.mjs": {
               "path": "lib/assistant.mjs",
@@ -1696,7 +1696,7 @@
           "specs": [
             "lib/lock.mjs:1-3"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/lock.mjs": {
               "path": "lib/lock.mjs",
@@ -1717,7 +1717,7 @@
             "server.mjs:221-248",
             "public/routes.js:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -1748,7 +1748,7 @@
             "scripts/demo-seed.mjs:1-4",
             "scripts/backup.mjs:1-2"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/demo-seed.mjs": {
               "path": "scripts/demo-seed.mjs",
@@ -1778,7 +1778,7 @@
           "specs": [
             "android-shell/README.md:3"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "android-shell/README.md": {
               "path": "android-shell/README.md",
@@ -1800,7 +1800,7 @@
             "lib/ingest.mjs:253-258",
             "lib/engine.mjs:1-6"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -1840,7 +1840,7 @@
           "specs": [
             "server.mjs:194-219"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -1860,7 +1860,7 @@
           "specs": [
             "public/core.js:368-376"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/core.js": {
               "path": "public/core.js",
@@ -1881,7 +1881,7 @@
             "server.mjs:495-535",
             "server.mjs:406-493"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -1913,7 +1913,7 @@
             "lib/chatwrites.mjs:1-13",
             "server.mjs:500-518"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/assistant.mjs": {
               "path": "lib/assistant.mjs",
@@ -1955,7 +1955,7 @@
             "lib/db.mjs:1-4",
             "lib/db.mjs:616-619"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -1995,7 +1995,7 @@
           "specs": [
             "lib/db.mjs:6-610"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/db.mjs": {
               "path": "lib/db.mjs",
@@ -2015,7 +2015,7 @@
           "specs": [
             "lib/tax.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/tax.mjs": {
               "path": "lib/tax.mjs",
@@ -2035,7 +2035,7 @@
           "specs": [
             "scripts/backup.mjs:1-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/backup.mjs": {
               "path": "scripts/backup.mjs",
@@ -2058,7 +2058,7 @@
             "public/core.js:432-437",
             "public/sw.js:5-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/core.js": {
               "path": "public/core.js",
@@ -2109,7 +2109,7 @@
             "server.mjs:1-8",
             "server.mjs:519-527"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2140,7 +2140,7 @@
             "server.mjs:250-251",
             "server.mjs:410-421"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2170,7 +2170,7 @@
           "specs": [
             "server.mjs:428-435"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2191,7 +2191,7 @@
             "server.mjs:500-518",
             "lib/apikey.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2221,7 +2221,7 @@
           "specs": [
             "lib/http.mjs:4-22"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/http.mjs": {
               "path": "lib/http.mjs",
@@ -2242,7 +2242,7 @@
             "server.mjs:86-87",
             "docs/faq.md:33"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2274,7 +2274,7 @@
             "server.mjs:55-57",
             "server.mjs:147"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/redbark.mjs": {
               "path": "lib/redbark.mjs",
@@ -2315,7 +2315,7 @@
             "server.mjs:102-103",
             "lib/webhook.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2346,7 +2346,7 @@
             "lib/wise.mjs:1-8",
             "server.mjs:104-109"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/wise.mjs": {
               "path": "lib/wise.mjs",
@@ -2376,7 +2376,7 @@
           "specs": [
             "server.mjs:148-166"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2397,7 +2397,7 @@
             "server.mjs:178-185",
             "lib/quotes.mjs:1-14"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2429,7 +2429,7 @@
             "lib/fx.mjs:17",
             "server.mjs:170-174"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/fx.mjs": {
               "path": "lib/fx.mjs",
@@ -2469,7 +2469,7 @@
           "specs": [
             "lib/logos.mjs:295-304"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/logos.mjs": {
               "path": "lib/logos.mjs",
@@ -2491,7 +2491,7 @@
             "lib/chatproxy.mjs:37-44",
             "server.mjs:189-191"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/chatproxy.mjs": {
               "path": "lib/chatproxy.mjs",
@@ -2532,7 +2532,7 @@
             "scripts/backup.mjs:2-10",
             "scripts/backup.mjs:24-25"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/backup.mjs": {
               "path": "scripts/backup.mjs",
@@ -2557,8 +2557,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.196Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.928Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture-ingest": {
       "claims": {
@@ -2568,7 +2568,7 @@
           "specs": [
             "lib/redbark.mjs:1-9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/redbark.mjs": {
               "path": "lib/redbark.mjs",
@@ -2590,7 +2590,7 @@
             "lib/redbark.mjs:38",
             "lib/redbark.mjs:98-99"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/redbark.mjs": {
               "path": "lib/redbark.mjs",
@@ -2630,7 +2630,7 @@
           "specs": [
             "lib/redbark.mjs:150-186"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/redbark.mjs": {
               "path": "lib/redbark.mjs",
@@ -2650,7 +2650,7 @@
           "specs": [
             "lib/ingest.mjs:349-370"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2671,7 +2671,7 @@
             "lib/ingest.mjs:219-258",
             "lib/dates.mjs:98-103"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2701,7 +2701,7 @@
           "specs": [
             "lib/ingest.mjs:9-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2723,7 +2723,7 @@
             "server.mjs:542-548",
             "server.mjs:580-583"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/schedule.mjs": {
               "path": "lib/schedule.mjs",
@@ -2764,7 +2764,7 @@
             "server.mjs:449-452",
             "server.mjs:542-548"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -2795,7 +2795,7 @@
             "lib/ingest.mjs:15-16",
             "lib/ingest.mjs:67-80"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2825,7 +2825,7 @@
           "specs": [
             "lib/ingest.mjs:83-109"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2846,7 +2846,7 @@
             "lib/ingest.mjs:111-150",
             "lib/accounts.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2877,7 +2877,7 @@
             "lib/ingest.mjs:1-3",
             "lib/ingest.mjs:165-218"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2908,7 +2908,7 @@
             "lib/ingest.mjs:11",
             "lib/ingest.mjs:371-385"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2939,7 +2939,7 @@
             "lib/ingest.mjs:278-282",
             "lib/accountmerge.mjs:1-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/ingest.mjs": {
               "path": "lib/ingest.mjs",
@@ -2971,7 +2971,7 @@
             "lib/live.mjs:1-6",
             "scripts/merge-accounts.mjs:4-7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/accountmerge.mjs": {
               "path": "lib/accountmerge.mjs",
@@ -3011,7 +3011,7 @@
           "specs": [
             "lib/webhook.mjs:1-16"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/webhook.mjs": {
               "path": "lib/webhook.mjs",
@@ -3032,7 +3032,7 @@
             "lib/webhook.mjs:57",
             "lib/webhook.mjs:82-88"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/webhook.mjs": {
               "path": "lib/webhook.mjs",
@@ -3063,7 +3063,7 @@
             "lib/webhook.mjs:6-8",
             "lib/webhook.mjs:92-112"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/webhook.mjs": {
               "path": "lib/webhook.mjs",
@@ -3094,7 +3094,7 @@
             "server.mjs:269-286",
             "server.mjs:413-420"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -3119,8 +3119,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.143Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.873Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture-engine": {
       "claims": {
@@ -3131,7 +3131,7 @@
             "lib/engine.mjs:1-6",
             "lib/engine.mjs:46-77"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/engine.mjs": {
               "path": "lib/engine.mjs",
@@ -3161,7 +3161,7 @@
           "specs": [
             "lib/engine.mjs:79-111"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/engine.mjs": {
               "path": "lib/engine.mjs",
@@ -3181,7 +3181,7 @@
           "specs": [
             "lib/engine.mjs:36-44"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/engine.mjs": {
               "path": "lib/engine.mjs",
@@ -3201,7 +3201,7 @@
           "specs": [
             "lib/categorise.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/categorise.mjs": {
               "path": "lib/categorise.mjs",
@@ -3221,7 +3221,7 @@
           "specs": [
             "lib/categorise.mjs:12-29"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/categorise.mjs": {
               "path": "lib/categorise.mjs",
@@ -3242,7 +3242,7 @@
             "lib/merchant.mjs:1-6",
             "lib/engine.mjs:20-34"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/merchant.mjs": {
               "path": "lib/merchant.mjs",
@@ -3274,7 +3274,7 @@
             "lib/categorise.mjs:300-304",
             "server.mjs:150-156"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/categorise.mjs": {
               "path": "lib/categorise.mjs",
@@ -3314,7 +3314,7 @@
           "specs": [
             ".env.example:48-52"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".env.example": {
               "path": ".env.example",
@@ -3336,7 +3336,7 @@
             "lib/transfers.mjs:91",
             "lib/transfers.mjs:108"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/transfers.mjs": {
               "path": "lib/transfers.mjs",
@@ -3376,7 +3376,7 @@
           "specs": [
             "lib/transfers.mjs:20-28"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/transfers.mjs": {
               "path": "lib/transfers.mjs",
@@ -3397,7 +3397,7 @@
             "lib/spend.mjs:1-12",
             "lib/spend.mjs:22-51"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/spend.mjs": {
               "path": "lib/spend.mjs",
@@ -3427,7 +3427,7 @@
           "specs": [
             "lib/recurring.mjs:1-14"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/recurring.mjs": {
               "path": "lib/recurring.mjs",
@@ -3447,7 +3447,7 @@
           "specs": [
             "lib/subscriptions.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/subscriptions.mjs": {
               "path": "lib/subscriptions.mjs",
@@ -3468,7 +3468,7 @@
             "lib/unusual.mjs:1-5",
             "lib/unusual.mjs:9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/unusual.mjs": {
               "path": "lib/unusual.mjs",
@@ -3499,7 +3499,7 @@
             "lib/alerts.mjs:1-10",
             "lib/alerts.mjs:22"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/alerts.mjs": {
               "path": "lib/alerts.mjs",
@@ -3531,7 +3531,7 @@
             "lib/logos.mjs:14-24",
             "lib/logos.mjs:295-304"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/logos.mjs": {
               "path": "lib/logos.mjs",
@@ -3572,7 +3572,7 @@
             "lib/logos.mjs:1-7",
             "lib/api.mjs:373"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/logos.mjs": {
               "path": "lib/logos.mjs",
@@ -3602,7 +3602,7 @@
           "specs": [
             "server.mjs:167-168"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -3617,8 +3617,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.121Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.849Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture-money-plan": {
       "claims": {
@@ -3629,7 +3629,7 @@
             "lib/income.mjs:1-13",
             "lib/income.mjs:19"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/income.mjs": {
               "path": "lib/income.mjs",
@@ -3660,7 +3660,7 @@
             "lib/income.mjs:6-10",
             "lib/income.mjs:324-361"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/income.mjs": {
               "path": "lib/income.mjs",
@@ -3691,7 +3691,7 @@
             "lib/cycles.mjs:1-6",
             "lib/cycles.mjs:11-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/cycles.mjs": {
               "path": "lib/cycles.mjs",
@@ -3721,7 +3721,7 @@
           "specs": [
             "lib/noa.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/noa.mjs": {
               "path": "lib/noa.mjs",
@@ -3741,7 +3741,7 @@
           "specs": [
             "lib/budgets.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/budgets.mjs": {
               "path": "lib/budgets.mjs",
@@ -3762,7 +3762,7 @@
             "lib/budgets.mjs:6-8",
             "lib/budgets.mjs:273"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/budgets.mjs": {
               "path": "lib/budgets.mjs",
@@ -3792,7 +3792,7 @@
           "specs": [
             "lib/loanbudget.mjs:1-6"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/loanbudget.mjs": {
               "path": "lib/loanbudget.mjs",
@@ -3812,7 +3812,7 @@
           "specs": [
             "lib/safe.mjs:1-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/safe.mjs": {
               "path": "lib/safe.mjs",
@@ -3832,7 +3832,7 @@
           "specs": [
             "lib/forecast.mjs:1-18"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/forecast.mjs": {
               "path": "lib/forecast.mjs",
@@ -3852,7 +3852,7 @@
           "specs": [
             "lib/plan.mjs:1-7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/plan.mjs": {
               "path": "lib/plan.mjs",
@@ -3872,7 +3872,7 @@
           "specs": [
             "lib/goals.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/goals.mjs": {
               "path": "lib/goals.mjs",
@@ -3892,7 +3892,7 @@
           "specs": [
             "lib/debt.mjs:1-6"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/debt.mjs": {
               "path": "lib/debt.mjs",
@@ -3912,7 +3912,7 @@
           "specs": [
             "lib/homeloan.mjs:1-7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/homeloan.mjs": {
               "path": "lib/homeloan.mjs",
@@ -3932,7 +3932,7 @@
           "specs": [
             "lib/bills.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/bills.mjs": {
               "path": "lib/bills.mjs",
@@ -3952,7 +3952,7 @@
           "specs": [
             "lib/networth.mjs:1-6"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/networth.mjs": {
               "path": "lib/networth.mjs",
@@ -3972,7 +3972,7 @@
           "specs": [
             "lib/holdings.mjs:1-11"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/holdings.mjs": {
               "path": "lib/holdings.mjs",
@@ -3995,7 +3995,7 @@
             "lib/dates.mjs:12-13",
             "lib/market.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/quotes.mjs": {
               "path": "lib/quotes.mjs",
@@ -4045,7 +4045,7 @@
           "specs": [
             "lib/superfund.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/superfund.mjs": {
               "path": "lib/superfund.mjs",
@@ -4065,7 +4065,7 @@
           "specs": [
             "lib/owed.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/owed.mjs": {
               "path": "lib/owed.mjs",
@@ -4085,7 +4085,7 @@
           "specs": [
             "lib/tax.mjs:1-5"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/tax.mjs": {
               "path": "lib/tax.mjs",
@@ -4106,7 +4106,7 @@
             "lib/taxestimate.mjs:1-10",
             "lib/taxrates.mjs:1-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/taxestimate.mjs": {
               "path": "lib/taxestimate.mjs",
@@ -4137,7 +4137,7 @@
             "lib/pack.mjs:1-6",
             "lib/zip.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/pack.mjs": {
               "path": "lib/pack.mjs",
@@ -4162,8 +4162,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.166Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.897Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture-manual-accounts": {
       "claims": {
@@ -4173,7 +4173,7 @@
           "specs": [
             "lib/manual.mjs:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/manual.mjs": {
               "path": "lib/manual.mjs",
@@ -4193,7 +4193,7 @@
           "specs": [
             "lib/manual.mjs:6-13"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/manual.mjs": {
               "path": "lib/manual.mjs",
@@ -4213,7 +4213,7 @@
           "specs": [
             "lib/manual.mjs:15-18"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/manual.mjs": {
               "path": "lib/manual.mjs",
@@ -4233,7 +4233,7 @@
           "specs": [
             "lib/manual.mjs:20-22"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/manual.mjs": {
               "path": "lib/manual.mjs",
@@ -4254,7 +4254,7 @@
             "server.mjs:441",
             "lib/api.mjs:104"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -4284,7 +4284,7 @@
           "specs": [
             "lib/csvimport.mjs:3-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/csvimport.mjs": {
               "path": "lib/csvimport.mjs",
@@ -4305,7 +4305,7 @@
             "lib/csvimport.mjs:10-14",
             "docs/csv-import.md:65"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/csvimport.mjs": {
               "path": "lib/csvimport.mjs",
@@ -4335,7 +4335,7 @@
           "specs": [
             "lib/csvimport.mjs:14-24"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/csvimport.mjs": {
               "path": "lib/csvimport.mjs",
@@ -4361,7 +4361,7 @@
             "test/fixtures/csv/macquarie.csv",
             "docs/faq.md:46"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "test/fixtures/csv/commbank-split.csv": {
               "path": "test/fixtures/csv/commbank-split.csv",
@@ -4411,7 +4411,7 @@
           "specs": [
             "lib/wise.mjs:1-9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/wise.mjs": {
               "path": "lib/wise.mjs",
@@ -4431,7 +4431,7 @@
           "specs": [
             "lib/wisesync.mjs:1-9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/wisesync.mjs": {
               "path": "lib/wisesync.mjs",
@@ -4452,7 +4452,7 @@
             "lib/wisesync.mjs:10-14",
             "lib/wisesync.mjs:25"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/wisesync.mjs": {
               "path": "lib/wisesync.mjs",
@@ -4483,7 +4483,7 @@
             "server.mjs:175-177",
             "lib/wisesync.mjs:17"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -4513,7 +4513,7 @@
           "specs": [
             "lib/fx.mjs:1-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/fx.mjs": {
               "path": "lib/fx.mjs",
@@ -4533,7 +4533,7 @@
           "specs": [
             "lib/fx.mjs:12-14"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/fx.mjs": {
               "path": "lib/fx.mjs",
@@ -4555,7 +4555,7 @@
             "lib/transfers.mjs:87",
             "lib/transfers.mjs:176"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/transfers.mjs": {
               "path": "lib/transfers.mjs",
@@ -4590,8 +4590,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.153Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.885Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture-access": {
       "claims": {
@@ -4602,7 +4602,7 @@
             "server.mjs:495-527",
             "server.mjs:250-251"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -4635,7 +4635,7 @@
             "server.mjs:263-266",
             "lib/apikey.mjs:7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -4687,7 +4687,7 @@
             "docker-compose.yml:22",
             "docker-compose.yml:52"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -4729,7 +4729,7 @@
             "lib/localfront.mjs:11-34",
             "docker-compose.yml:33"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/localfront.mjs": {
               "path": "lib/localfront.mjs",
@@ -4769,7 +4769,7 @@
           "specs": [
             "lib/lock.mjs:1-9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/lock.mjs": {
               "path": "lib/lock.mjs",
@@ -4789,7 +4789,7 @@
           "specs": [
             "lib/lock.mjs:5-21"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/lock.mjs": {
               "path": "lib/lock.mjs",
@@ -4812,7 +4812,7 @@
             "server.mjs:371-374",
             "server.mjs:523-527"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -4863,7 +4863,7 @@
             "server.mjs:129-137",
             "scripts/lock-reset.mjs:1-11"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -4895,7 +4895,7 @@
             "server.mjs:411",
             "server.mjs:139-145"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/androidapp.mjs": {
               "path": "lib/androidapp.mjs",
@@ -4936,7 +4936,7 @@
             "lib/assistant.mjs:1-8",
             "lib/assistant.mjs:435-473"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/assistant.mjs": {
               "path": "lib/assistant.mjs",
@@ -4968,7 +4968,7 @@
             "server.mjs:500-510",
             "server.mjs:285-286"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/apikey.mjs": {
               "path": "lib/apikey.mjs",
@@ -5009,7 +5009,7 @@
             "server.mjs:66-72",
             "server.mjs:498"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5039,7 +5039,7 @@
           "specs": [
             "lib/chatwrites.mjs:1-13"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/chatwrites.mjs": {
               "path": "lib/chatwrites.mjs",
@@ -5059,7 +5059,7 @@
           "specs": [
             "lib/undo.mjs:1-19"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/undo.mjs": {
               "path": "lib/undo.mjs",
@@ -5080,7 +5080,7 @@
             "server.mjs:511-518",
             "server.mjs:467-476"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5111,7 +5111,7 @@
             "server.mjs:192",
             "server.mjs:470-476"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5143,7 +5143,7 @@
             "lib/chatproxy.mjs:37-44",
             "server.mjs:187-192"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/chatproxy.mjs": {
               "path": "lib/chatproxy.mjs",
@@ -5184,7 +5184,7 @@
             "lib/chatproxy.mjs:11-17",
             "lib/chatproxy.mjs:109"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/chatproxy.mjs": {
               "path": "lib/chatproxy.mjs",
@@ -5215,7 +5215,7 @@
             "server.mjs:239-246",
             "public/core.js:226"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5245,7 +5245,7 @@
           "specs": [
             "lib/chatturn.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/chatturn.mjs": {
               "path": "lib/chatturn.mjs",
@@ -5266,7 +5266,7 @@
             "server.mjs:428-435",
             "lib/http.mjs:49-57"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5296,7 +5296,7 @@
           "specs": [
             "lib/http.mjs:4-22"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/http.mjs": {
               "path": "lib/http.mjs",
@@ -5316,7 +5316,7 @@
           "specs": [
             "server.mjs:42"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5337,7 +5337,7 @@
             "lib/http.mjs:58-68",
             "lib/api.mjs:87-89"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/http.mjs": {
               "path": "lib/http.mjs",
@@ -5362,8 +5362,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.110Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.837Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture-frontend": {
       "claims": {
@@ -5374,7 +5374,7 @@
             "public/core.js:1-3",
             "public/app.js:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/core.js": {
               "path": "public/core.js",
@@ -5404,7 +5404,7 @@
           "specs": [
             "server.mjs:223-248"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5425,7 +5425,7 @@
             "server.mjs:247",
             "server.mjs:488-491"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5457,7 +5457,7 @@
             "public/routes.js:10-69",
             "public/routes.js:97"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/routes.js": {
               "path": "public/routes.js",
@@ -5500,7 +5500,7 @@
             "public/demo-math.js:1-8",
             "server.mjs:230"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/ux-model.js": {
               "path": "public/ux-model.js",
@@ -5552,7 +5552,7 @@
             "public/sw.js:14-17",
             "public/sw.js:36-52"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/sw.js": {
               "path": "public/sw.js",
@@ -5593,7 +5593,7 @@
             "public/sw.js:6-10",
             "public/sw.js:20-32"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/sw.js": {
               "path": "public/sw.js",
@@ -5624,7 +5624,7 @@
             "public/core.js:368-376",
             "public/core.js:432-437"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/core.js": {
               "path": "public/core.js",
@@ -5654,7 +5654,7 @@
           "specs": [
             "public/core.js:212-220"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/core.js": {
               "path": "public/core.js",
@@ -5675,7 +5675,7 @@
             "public/core.js:228-232",
             "public/demo-math.js:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/core.js": {
               "path": "public/core.js",
@@ -5708,7 +5708,7 @@
             "public/kit/VERSION",
             "public/kit-boot.js:1-4"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/style.css": {
               "path": "public/style.css",
@@ -5753,7 +5753,7 @@
           "specs": [
             "public/charts.js:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "public/charts.js": {
               "path": "public/charts.js",
@@ -5773,7 +5773,7 @@
           "specs": [
             "docs/reference.md:230-263"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "docs/reference.md": {
               "path": "docs/reference.md",
@@ -5788,8 +5788,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.133Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.862Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-architecture-running": {
       "claims": {
@@ -5800,7 +5800,7 @@
             "server.mjs:44-46",
             ".env.example:4-16"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -5830,7 +5830,7 @@
           "specs": [
             "scripts/demo-seed.mjs:1-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/demo-seed.mjs": {
               "path": "scripts/demo-seed.mjs",
@@ -5851,7 +5851,7 @@
             "scripts/local.mjs:1-9",
             "scripts/local.mjs:17-37"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/local.mjs": {
               "path": "scripts/local.mjs",
@@ -5881,7 +5881,7 @@
           "specs": [
             "scripts/ui-fixture.mjs:1-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/ui-fixture.mjs": {
               "path": "scripts/ui-fixture.mjs",
@@ -5902,7 +5902,7 @@
             "Dockerfile:1-33",
             "docker-compose.yml:1-12"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "Dockerfile": {
               "path": "Dockerfile",
@@ -5935,7 +5935,7 @@
             "scripts/backup.mjs:40",
             "docs/self-hosting.md:184-191"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/backup.mjs": {
               "path": "scripts/backup.mjs",
@@ -5987,7 +5987,7 @@
             "scripts/backup.mjs:48-60",
             "scripts/backup.mjs:81-83"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/backup.mjs": {
               "path": "scripts/backup.mjs",
@@ -6027,7 +6027,7 @@
           "specs": [
             "scripts/restore-test.mjs:1-6"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/restore-test.mjs": {
               "path": "scripts/restore-test.mjs",
@@ -6047,7 +6047,7 @@
           "specs": [
             "docs/self-hosting.md:184-191"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "docs/self-hosting.md": {
               "path": "docs/self-hosting.md",
@@ -6068,7 +6068,7 @@
             "scripts/check-env.mjs:1-6",
             "lib/envcheck.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/check-env.mjs": {
               "path": "scripts/check-env.mjs",
@@ -6098,7 +6098,7 @@
           "specs": [
             "android-shell/README.md:3"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "android-shell/README.md": {
               "path": "android-shell/README.md",
@@ -6119,7 +6119,7 @@
             "android-shell/README.md:3",
             "android-shell/README.md:30-39"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "android-shell/README.md": {
               "path": "android-shell/README.md",
@@ -6151,7 +6151,7 @@
             "test/fixtures/fake-redbark.mjs:1-3",
             "README.md:56"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".github/workflows/ci.yml": {
               "path": ".github/workflows/ci.yml",
@@ -6191,7 +6191,7 @@
           "specs": [
             "docs/maintainers.md:25"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "docs/maintainers.md": {
               "path": "docs/maintainers.md",
@@ -6210,9 +6210,9 @@
           "line": 38,
           "specs": [
             "docs/maintainers.md:31-52",
-            "scripts/export-public.mjs:66-80"
+            "scripts/export-public.mjs:66-82"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "docs/maintainers.md": {
               "path": "docs/maintainers.md",
@@ -6226,12 +6226,12 @@
             },
             "scripts/export-public.mjs": {
               "path": "scripts/export-public.mjs",
-              "blob": "c303e3d2b48878d2ee17c2f0ca66a420f27410b2",
-              "commit": "359aaeef8153e068a7d4a850815ad2615f8979ff",
+              "blob": "27e6a004f34557f6e3e37fafd1a30174a3c7184c",
+              "commit": "f0a31dcfa479325a8d3416251765a805f55a206e",
               "range": {
                 "start": 66,
-                "end": 80,
-                "hash": "a0265792da84e0cd9280770bcfb9636d76b2849a"
+                "end": 82,
+                "hash": "d6571ed27bf520fad2b72a95e22b385c0b4d55df"
               }
             }
           }
@@ -6243,7 +6243,7 @@
             ".github/workflows/upkeep.yml:24-31",
             ".github/workflows/upkeep.yml:62-71"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".github/workflows/upkeep.yml": {
               "path": ".github/workflows/upkeep.yml",
@@ -6268,8 +6268,8 @@
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.179Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.910Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     },
     "mint-agents": {
       "claims": {
@@ -6280,7 +6280,7 @@
             "Dockerfile:1-3",
             "CONTRIBUTING.md:9"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "Dockerfile": {
               "path": "Dockerfile",
@@ -6310,7 +6310,7 @@
           "specs": [
             ".github/workflows/ci.yml:27-28"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".github/workflows/ci.yml": {
               "path": ".github/workflows/ci.yml",
@@ -6331,7 +6331,7 @@
             ".github/workflows/ci.yml:29-30",
             "CONTRIBUTING.md:26-30"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".github/workflows/ci.yml": {
               "path": ".github/workflows/ci.yml",
@@ -6362,7 +6362,7 @@
             ".github/workflows/ci.yml:31-32",
             "scripts/secret-scan.mjs:1-6"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".github/workflows/ci.yml": {
               "path": ".github/workflows/ci.yml",
@@ -6393,7 +6393,7 @@
             ".github/workflows/ci.yml",
             "CONTRIBUTING.md:10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             ".github/workflows/ci.yml": {
               "path": ".github/workflows/ci.yml",
@@ -6419,7 +6419,7 @@
             "scripts/demo-seed.mjs:8",
             "scripts/demo-seed.mjs:18"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/demo-seed.mjs": {
               "path": "scripts/demo-seed.mjs",
@@ -6450,7 +6450,7 @@
             "scripts/local.mjs:1-4",
             "scripts/local.mjs:19-23"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/local.mjs": {
               "path": "scripts/local.mjs",
@@ -6480,7 +6480,7 @@
           "specs": [
             "scripts/access.mjs:1-23"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/access.mjs": {
               "path": "scripts/access.mjs",
@@ -6500,7 +6500,7 @@
           "specs": [
             "scripts/lock-reset.mjs:1-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/lock-reset.mjs": {
               "path": "scripts/lock-reset.mjs",
@@ -6521,7 +6521,7 @@
             "lib/db.mjs:1-3",
             "CONTRIBUTING.md:8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/db.mjs": {
               "path": "lib/db.mjs",
@@ -6551,7 +6551,7 @@
           "specs": [
             "lib/dates.mjs:1-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/dates.mjs": {
               "path": "lib/dates.mjs",
@@ -6572,7 +6572,7 @@
             "CONTRIBUTING.md:9",
             "server.mjs:1-8"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "CONTRIBUTING.md": {
               "path": "CONTRIBUTING.md",
@@ -6602,7 +6602,7 @@
           "specs": [
             "CONTRIBUTING.md:37"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "CONTRIBUTING.md": {
               "path": "CONTRIBUTING.md",
@@ -6622,7 +6622,7 @@
           "specs": [
             "CONTRIBUTING.md:7"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "CONTRIBUTING.md": {
               "path": "CONTRIBUTING.md",
@@ -6642,7 +6642,7 @@
           "specs": [
             "CONTRIBUTING.md:30"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "CONTRIBUTING.md": {
               "path": "CONTRIBUTING.md",
@@ -6663,7 +6663,7 @@
             "CONTRIBUTING.md:11-12",
             "test/repo-furniture.test.mjs:115-118"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "CONTRIBUTING.md": {
               "path": "CONTRIBUTING.md",
@@ -6693,7 +6693,7 @@
           "specs": [
             "CONTRIBUTING.md:39-45"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "CONTRIBUTING.md": {
               "path": "CONTRIBUTING.md",
@@ -6713,7 +6713,7 @@
           "specs": [
             "test/repo-furniture.test.mjs:25-29"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "test/repo-furniture.test.mjs": {
               "path": "test/repo-furniture.test.mjs",
@@ -6737,7 +6737,7 @@
             "lib/localfront.mjs:39",
             "lib/accessfront.mjs:63"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/apikey.mjs": {
               "path": "lib/apikey.mjs",
@@ -6798,7 +6798,7 @@
             "server.mjs:368-375",
             "docs/access.md"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -6824,7 +6824,7 @@
             "server.mjs:92-94",
             "scripts/lock-reset.mjs:8-10"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "server.mjs": {
               "path": "server.mjs",
@@ -6854,7 +6854,7 @@
           "specs": [
             "lib/accessfront.mjs:53-61"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "lib/accessfront.mjs": {
               "path": "lib/accessfront.mjs",
@@ -6876,7 +6876,7 @@
             "test/check-env.test.mjs:15",
             ".github/workflows/ci.yml:24-26"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "test/backup.test.mjs": {
               "path": "test/backup.test.mjs",
@@ -6920,7 +6920,7 @@
             "test/access-front.test.mjs",
             "docs/access.md"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/local.mjs": {
               "path": "scripts/local.mjs",
@@ -6961,7 +6961,7 @@
             "dossier-scribe.json",
             "dossiers/prd.md"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "dossier-scribe.json": {
               "path": "dossier-scribe.json",
@@ -6975,29 +6975,40 @@
             }
           }
         },
-        "503a423d5ebf": {
-          "text": "`scripts/export-public.mjs` never exports `AGENTS.md` or `CLAUDE.md`, so upstream updates do not carry them.",
+        "b0760996fe60": {
+          "text": "`scripts/export-public.mjs` never exports `AGENTS.md`, `CLAUDE.md` or the `dossiers/agents.md` pin link, so upstream updates do not carry them. It also drops...",
           "line": 46,
           "specs": [
-            "scripts/export-public.mjs:66-74"
+            "scripts/export-public.mjs:66-76",
+            "scripts/export-public.mjs:103-119"
           ],
-          "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4",
+          "head": "daf34b1ef8682e20a077a5c1539eff25131777e6",
           "files": {
             "scripts/export-public.mjs": {
               "path": "scripts/export-public.mjs",
-              "blob": "c303e3d2b48878d2ee17c2f0ca66a420f27410b2",
-              "commit": "359aaeef8153e068a7d4a850815ad2615f8979ff",
+              "blob": "27e6a004f34557f6e3e37fafd1a30174a3c7184c",
+              "commit": "f0a31dcfa479325a8d3416251765a805f55a206e",
               "range": {
                 "start": 66,
-                "end": 74,
-                "hash": "2285923e6f41f3dee3d34418a08ba19e06e82a3f"
+                "end": 76,
+                "hash": "da0c372bd3d99755dc3d212313fc6f2aab64663c"
+              }
+            },
+            "scripts/export-public.mjs:103-119": {
+              "path": "scripts/export-public.mjs",
+              "blob": "27e6a004f34557f6e3e37fafd1a30174a3c7184c",
+              "commit": "f0a31dcfa479325a8d3416251765a805f55a206e",
+              "range": {
+                "start": 103,
+                "end": 119,
+                "hash": "701e1712881a7672a479262a6edb04405b73a449"
               }
             }
           }
         }
       },
-      "pinnedAt": "2026-12-08T20:17:37.097Z",
-      "head": "84f79b4d6f6e88add290727d2d73ba1da13423c4"
+      "pinnedAt": "2026-12-08T20:25:22.824Z",
+      "head": "daf34b1ef8682e20a077a5c1539eff25131777e6"
     }
   }
 }
