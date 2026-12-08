@@ -5,9 +5,9 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -87,6 +87,45 @@ test('a clean repo exports as one commit, no remote, without data, env, keystore
   assert.ok(!git(out, 'log', '--all', '--format=%s').includes('private history'), 'no private history');
   assert.ok(!git(out, 'ls-files').split('\n').some((f) => /^(data|backups|\.shots)\/|^\.env$|keystore/.test(f)), 'none of it is tracked either');
   assert.match(r.stdout, /one commit/);
+});
+
+// The private agent file is pinned like any doc: a link in docs/README.md, a pin link in dossiers/ and an
+// entry in the dossier lock. The public copy drops the file, so it must drop every pointer at it too.
+function addPrivateAgentFile(dir) {
+  put(dir, 'AGENTS.md', '---\nslug: demo-agents\nname: Demo agent guide\nrepo: .\nstatus: active\nlast_verified: 2026-12-09\n---\n\n# Demo: guide for coding agents\n');
+  put(dir, 'CLAUDE.md', '@AGENTS.md\n');
+  put(dir, 'docs/guide.md', '# Guide\n');
+  put(dir, 'docs/README.md', '# Docs\n\n| [guide.md](guide.md) | The guide |\n| [AGENTS.md](../AGENTS.md) (private tree only) | For coding agents |\n');
+  put(dir, 'dossiers/mint.md', '---\nslug: mint\nname: Mint\nrepo: .\nstatus: active\nlast_verified: 2026-12-09\n---\n');
+  symlinkSync('../AGENTS.md', join(dir, 'dossiers', 'agents.md'));
+  put(dir, 'dossiers/.dossier-lock.json', JSON.stringify({ version: 1, docs: { mint: { claims: {} }, 'demo-agents': { claims: { a1: { text: 'a claim from the agent file' } } } } }, null, 2) + '\n');
+  git(dir, 'add', '-A', '-f');
+  git(dir, 'commit', '-q', '-m', 'agent file');
+}
+
+const textFiles = (dir) => readdirSync(dir, { recursive: true }).filter((f) => !f.startsWith('.git') && /\.(md|json)$/.test(f) && statSync(join(dir, f)).isFile());
+
+test('the export leaves no pointer at the private agent file: no pin link, no lock entry, no dangling doc link', () => {
+  const src = join(work, 'agents');
+  makeRepo(src);
+  addPrivateAgentFile(src);
+  const out = join(work, 'out-agents');
+  const r = exportFrom(src, out);
+  assert.equal(r.status, 0, r.stderr + r.stdout);
+  for (const gone of ['AGENTS.md', 'CLAUDE.md', 'dossiers/agents.md']) assert.ok(!git(out, 'ls-files').split('\n').includes(gone), `${gone} was omitted`);
+  const lock = JSON.parse(readFileSync(join(out, 'dossiers/.dossier-lock.json'), 'utf8'));
+  assert.deepEqual(Object.keys(lock.docs), ['mint'], 'the lock keeps the public dossier and drops the private one');
+  const index = readFileSync(join(out, 'docs/README.md'), 'utf8');
+  assert.match(index, /\[guide\.md\]\(guide\.md\)/, 'links to exported files are untouched');
+  assert.match(index, /`AGENTS\.md` \(private tree only\)/, 'the private row stays, as plain text');
+  for (const f of textFiles(out)) {
+    const body = readFileSync(join(out, f), 'utf8');
+    assert.ok(!body.includes('demo-agents'), `${f} names the private dossier`);
+    for (const m of body.matchAll(/\]\(([^)\s#]+)/g)) {
+      if (/^[a-z]+:/i.test(m[1])) continue;
+      assert.ok(existsSync(resolve(out, dirname(f), m[1])), `${f} links to ${m[1]}, which the export left out`);
+    }
+  }
 });
 
 test('a planted secret in a tracked file makes the export refuse: non-zero, nothing written, the secret never printed', () => {
