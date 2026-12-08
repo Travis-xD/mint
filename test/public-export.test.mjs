@@ -5,7 +5,7 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -126,6 +126,31 @@ test('the export leaves no pointer at the private agent file: no pin link, no lo
       assert.ok(existsSync(resolve(out, dirname(f), m[1])), `${f} links to ${m[1]}, which the export left out`);
     }
   }
+});
+
+// A tracked symlink can point anywhere. The scrub must rewrite only regular files inside the stage, never
+// write through a link (a file link or a linked folder) to a file outside it.
+test('the scrub never writes through a symlink: files outside the stage stay untouched, in-stage targets are scrubbed', () => {
+  const src = join(work, 'links');
+  makeRepo(src);
+  addPrivateAgentFile(src);
+  const outside = join(work, 'links-outside');
+  const fileBody = '# Outside\n\n[AGENTS.md](../AGENTS.md)\n';
+  const dirBody = '# Outside too\n\n[AGENTS.md](../../AGENTS.md)\n';
+  put(outside, 'file.md', fileBody);
+  put(outside, 'dir/inner.md', dirBody);
+  symlinkSync(join(outside, 'file.md'), join(src, 'docs', 'outside.md'));
+  symlinkSync(join(outside, 'dir'), join(src, 'docs', 'ext'));
+  symlinkSync('../docs/README.md', join(src, 'dossiers', 'docs-index.md'));
+  git(src, 'add', '-A', '-f');
+  git(src, 'commit', '-q', '-m', 'links');
+  const out = join(work, 'out-links');
+  const r = exportFrom(src, out);
+  assert.equal(readFileSync(join(outside, 'file.md'), 'utf8'), fileBody, 'a linked .md outside the stage was written through');
+  assert.equal(readFileSync(join(outside, 'dir/inner.md'), 'utf8'), dirBody, 'a file under a linked folder outside the stage was written through');
+  assert.equal(r.status, 0, r.stderr + r.stdout);
+  assert.ok(lstatSync(join(out, 'dossiers/docs-index.md')).isSymbolicLink(), 'the in-stage pin link is still a link');
+  assert.match(readFileSync(join(out, 'docs/README.md'), 'utf8'), /`AGENTS\.md` \(private tree only\)/, 'its in-stage target is scrubbed as its own file');
 });
 
 test('a planted secret in a tracked file makes the export refuse: non-zero, nothing written, the secret never printed', () => {
