@@ -43,7 +43,7 @@ The doc index is docs/README.md. Read docs/ARCHITECTURE.md before changing struc
 - `test/backup.test.mjs` and `test/check-env.test.mjs` call the `age-keygen` binary, so they fail on a machine without `age` installed. <!-- src: test/backup.test.mjs:21, test/check-env.test.mjs:15, .github/workflows/ci.yml:24-26 -->
 - This repo is a fork of the public Mint. Its own additions are `MINT_INNER_PORT` in local mode and the Access front (`lib/accessfront.mjs`, `scripts/access.mjs`, `test/access-front.test.mjs`, `docs/access.md`): keep them when merging upstream updates. <!-- src: scripts/local.mjs:21-23, scripts/access.mjs, lib/accessfront.mjs, test/access-front.test.mjs, docs/access.md -->
 - The pin links in `dossiers/` must be relative (`../docs/PRD.md`). Upstream exports commit them as absolute `/tmp/mint-export-*` paths, which breaks `dossier-scribe` after every upstream merge: keep ours on conflict. <!-- src: dossier-scribe.json, dossiers/prd.md -->
-- `scripts/export-public.mjs` never exports `AGENTS.md` or `CLAUDE.md`, so upstream updates do not carry them. <!-- src: scripts/export-public.mjs:66-74 -->
+- `scripts/export-public.mjs` never exports `AGENTS.md`, `CLAUDE.md` or the `dossiers/agents.md` pin link, so upstream updates do not carry them. It also drops the agent file's dossier lock entry and turns any markdown link to a left-out file into plain text, so the `docs/README.md` row that links `AGENTS.md` stays a link here and is plain text in public. <!-- src: scripts/export-public.mjs:66-76, scripts/export-public.mjs:103-119 -->
 
 ## Unverified
 

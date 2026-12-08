@@ -35,7 +35,7 @@ The same server runs in four ways. What differs is who sits in front of it and w
 
 - CI runs the syntax check, `node --test test/` and the secret scan on every push, pull request and weekly. Tests need no network and use fakes for Redbark, Wise and Frankfurter. <!-- src: .github/workflows/ci.yml:1-32, test/fixtures/fake-redbark.mjs:1-3, README.md:56 -->
 - A release is a `CHANGELOG.md` section: a workflow compares its version with the tags, runs the tests, builds and checks the image through the demo, pushes it for amd64 and arm64 and tags the release. <!-- src: docs/maintainers.md:25 -->
-- Publishing to the public repository is `scripts/export-public.mjs`, which commits the tracked files minus an exclude list, after a secret and personal-data scan and an image gate, as one new commit. <!-- src: docs/maintainers.md:31-52, scripts/export-public.mjs:66-80 -->
+- Publishing to the public repository is `scripts/export-public.mjs`, which commits the tracked files minus an exclude list, after a secret and personal-data scan and an image gate, as one new commit. <!-- src: docs/maintainers.md:31-52, scripts/export-public.mjs:66-82 -->
 - The weekly upkeep workflow checks links in the docs and runs `dossier-scribe` over `dossiers/` to flag claims whose cited files changed. <!-- src: .github/workflows/upkeep.yml:24-31, .github/workflows/upkeep.yml:62-71 -->
 
 ## Unverified
