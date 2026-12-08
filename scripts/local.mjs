@@ -18,7 +18,9 @@ import { createFront } from '../lib/localfront.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PORT = Number(process.env.MINT_PORT || 8981);
 const freePort = () => new Promise((res) => { const s = createServer().listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => res(port)); }); });
-const inner = await freePort();
+// MINT_INNER_PORT pins the real server's port, so an assistant on this box can reach /api/assistant/
+// with MINT_API_KEY directly: through the front its key is refused, since the front adds gateway headers.
+const inner = Number(process.env.MINT_INNER_PORT) || await freePort();
 // Fresh each run. It only has to be something Mint's gate can check: nothing but the front ever sends it.
 const gate = randomBytes(24).toString('hex');
 const origin = `http://127.0.0.1:${PORT}`;
