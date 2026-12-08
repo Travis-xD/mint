@@ -43,7 +43,7 @@
 // (or MINT_DENYLIST), see scripts/secret-scan.mjs. The export refuses to run if that file is missing or
 // has no entries: without it the scans would pass a tree holding every one of those strings.
 import { execFileSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, realpathSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { dirname, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -109,12 +109,18 @@ function scrubPrivateRefs(stage, omitted, slugs) {
     for (const slug of slugs) delete body.docs?.[slug];
     writeFileSync(lock, JSON.stringify(body, null, 2) + '\n');
   }
+  // walkFiles follows links, and a tracked link can point outside the stage. Rewrite only a file reached
+  // with no link on the way (the link itself, or a linked folder above it); a link's in-stage target is
+  // walked, and scrubbed, as its own file.
+  const real = realpathSync(stage);
   for (const rel of walkFiles(stage)) {
     if (!rel.endsWith('.md')) continue;
-    const text = readFileSync(join(stage, rel), 'utf8');
+    const p = join(stage, rel);
+    if (realpathSync(p) !== join(real, rel)) continue;
+    const text = readFileSync(p, 'utf8');
     const out = text.replace(/\[([^\]]+)\]\(([^)\s#]+)(#[^)\s]*)?\)/g, (link, label, target) =>
       (/^[a-z][a-z0-9+.-]*:/i.test(target) || !omitted.has(posix.normalize(posix.join(posix.dirname(rel), target))) ? link : `\`${label}\``));
-    if (out !== text) writeFileSync(join(stage, rel), out);
+    if (out !== text) writeFileSync(p, out);
   }
 }
 
