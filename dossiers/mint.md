@@ -3,7 +3,7 @@ slug: mint
 name: Mint
 repo: .
 status: active
-last_verified: 2026-11-03
+last_verified: 2026-12-08
 tags: [node, sqlite, self-hosted, finance]
 ---
 

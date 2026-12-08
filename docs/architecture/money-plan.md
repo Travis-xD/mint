@@ -3,7 +3,7 @@ slug: mint-architecture-money-plan
 name: Mint architecture, money plan
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Money plan: pay cycles, budgets, wealth and tax

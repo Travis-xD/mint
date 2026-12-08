@@ -3,7 +3,7 @@ slug: mint-architecture-engine
 name: Mint architecture, engine
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Engine: categorising, transfers, recurring and alerts

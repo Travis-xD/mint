@@ -3,7 +3,7 @@ slug: mint-architecture-ingest
 name: Mint architecture, ingest
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Ingest: Redbark, the webhook and the schedule

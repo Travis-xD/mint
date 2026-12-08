@@ -3,7 +3,7 @@ slug: mint-architecture-running
 name: Mint architecture, running it
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Running it: modes, backups, the Android shell and the pipeline

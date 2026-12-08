@@ -3,7 +3,7 @@ slug: mint-prd
 name: Mint PRD
 repo: .
 status: active
-last_verified: 2026-11-22
+last_verified: 2026-12-08
 ---
 
 # Mint: product requirements

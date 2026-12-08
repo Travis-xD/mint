@@ -3,7 +3,7 @@ slug: mint-agents
 name: Mint agent guide
 repo: .
 status: active
-last_verified: 2026-12-09
+last_verified: 2026-12-08
 ---
 
 # Mint: guide for coding agents
